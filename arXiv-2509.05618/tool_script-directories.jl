@@ -3,6 +3,9 @@
 # This software is released under the MIT License.
 # https://opensource.org/licenses/MIT
 
+using DelimitedFiles
+using JLD2
+
 data_directory = joinpath(@__DIR__, "data")
 external_data_directory = joinpath(data_directory, "ext")
 output_data_directory = joinpath(data_directory, "out")
